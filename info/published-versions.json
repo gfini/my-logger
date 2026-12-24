@@ -1,5 +1,10 @@
 [
     {
+        "version": "1.11.8",
+        "sequenceNumber": 11,
+        "hasNewFeatures": false
+    },
+    {
         "version": "1.11.6",
         "sequenceNumber": 10,
         "hasNewFeatures": true
